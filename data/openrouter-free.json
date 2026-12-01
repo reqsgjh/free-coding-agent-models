@@ -1,7 +1,7 @@
 {
-  "fetched_at": "2026-11-30T15:03:29.002031+00:00",
+  "fetched_at": "2026-12-01T22:23:18.170675+00:00",
   "source": "https://openrouter.ai/api/v1/models",
-  "total_models": 473,
+  "total_models": 469,
   "free_models": 13,
   "models": [
     {
@@ -104,18 +104,18 @@
       }
     },
     {
-      "id": "particle-ai/particle-1:free",
-      "name": "Particle AI: Particle-1 (free)",
-      "context_length": 1048576,
+      "id": "recursive/flint-v1.0:free",
+      "name": "Recursive: Flint (free)",
+      "context_length": 262144,
       "pricing": {
         "prompt": "0",
         "completion": "0"
       }
     },
     {
-      "id": "recursive/flint-v1.0:free",
-      "name": "Recursive: Flint (free)",
-      "context_length": 262144,
+      "id": "scaledown/toolcall:free",
+      "name": "ScaleDown: Toolcall (free)",
+      "context_length": 1000000,
       "pricing": {
         "prompt": "0",
         "completion": "0"
