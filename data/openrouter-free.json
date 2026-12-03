@@ -1,8 +1,8 @@
 {
-  "fetched_at": "2026-12-01T22:23:18.170675+00:00",
+  "fetched_at": "2026-12-03T03:33:47.353202+00:00",
   "source": "https://openrouter.ai/api/v1/models",
   "total_models": 469,
-  "free_models": 13,
+  "free_models": 14,
   "models": [
     {
       "id": "baidu/ernie-5.5-flash-preview:free",
@@ -104,8 +104,17 @@
       }
     },
     {
-      "id": "recursive/flint-v1.0:free",
-      "name": "Recursive: Flint (free)",
+      "id": "recursive/flint-v1.1:free",
+      "name": "Recursive: Flint 1.1 (free)",
+      "context_length": 262144,
+      "pricing": {
+        "prompt": "0",
+        "completion": "0"
+      }
+    },
+    {
+      "id": "~recursive/flint-latest:free",
+      "name": "Recursive: Flint Latest (free)",
       "context_length": 262144,
       "pricing": {
         "prompt": "0",
