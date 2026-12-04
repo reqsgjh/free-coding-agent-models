@@ -6,8 +6,8 @@ Student-focused snapshot of providers that advertise **free** models for coding 
 
 This repo is updated daily by GitHub Actions from public provider catalogs (starting with OpenRouter’s unauthenticated `/api/v1/models`).
 
-- Live OpenRouter catalog pulled: **469** models
-- Priced at $0 input + $0 output today: **14** models
+- Live OpenRouter catalog pulled: **468** models
+- Priced at $0 input + $0 output today: **15** models
 
 ## Verdict for students
 
@@ -55,7 +55,7 @@ This repo is updated daily by GitHub Actions from public provider catalogs (star
 
 <!-- OPENROUTER_FREE_START -->
 
-Pulled from `GET https://openrouter.ai/api/v1/models` with `pricing.prompt == 0` and `pricing.completion == 0` on 2026-12-03 03:33 UTC.
+Pulled from `GET https://openrouter.ai/api/v1/models` with `pricing.prompt == 0` and `pricing.completion == 0` on 2026-12-04 05:03 UTC.
 
 | Model ID | Name | Context |
 | --- | --- | --- |
@@ -70,6 +70,7 @@ Pulled from `GET https://openrouter.ai/api/v1/models` with `pricing.prompt == 0`
 | `nvidia/nemotron-3-ultra-550b-a55b:free` | NVIDIA: Nemotron 3 Ultra (free) | 1M |
 | `nvidia/nemotron-3.5-lightning:free` | NVIDIA: Nemotron 3.5 Lightning (free) | 1M |
 | `nvidia/nemotron-3.5-super-vl:free` | NVIDIA: Nemotron 3.5 Super VL (free) | 1M |
+| `particle-ai/particle-1:free` | Particle AI: Particle-1 (free) | 1.0M |
 | `recursive/flint-v1.1:free` | Recursive: Flint 1.1 (free) | 262K |
 | `~recursive/flint-latest:free` | Recursive: Flint Latest (free) | 262K |
 | `scaledown/toolcall:free` | ScaleDown: Toolcall (free) | 1M |
