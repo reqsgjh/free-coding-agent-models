@@ -6,8 +6,8 @@ Student-focused snapshot of providers that advertise **free** models for coding 
 
 This repo is updated daily by GitHub Actions from public provider catalogs (starting with OpenRouter’s unauthenticated `/api/v1/models`).
 
-- Live OpenRouter catalog pulled: **468** models
-- Priced at $0 input + $0 output today: **15** models
+- Live OpenRouter catalog pulled: **472** models
+- Priced at $0 input + $0 output today: **16** models
 
 ## Verdict for students
 
@@ -55,7 +55,7 @@ This repo is updated daily by GitHub Actions from public provider catalogs (star
 
 <!-- OPENROUTER_FREE_START -->
 
-Pulled from `GET https://openrouter.ai/api/v1/models` with `pricing.prompt == 0` and `pricing.completion == 0` on 2026-12-04 05:03 UTC.
+Pulled from `GET https://openrouter.ai/api/v1/models` with `pricing.prompt == 0` and `pricing.completion == 0` on 2026-12-05 13:06 UTC.
 
 | Model ID | Name | Context |
 | --- | --- | --- |
@@ -74,6 +74,7 @@ Pulled from `GET https://openrouter.ai/api/v1/models` with `pricing.prompt == 0`
 | `recursive/flint-v1.1:free` | Recursive: Flint 1.1 (free) | 262K |
 | `~recursive/flint-latest:free` | Recursive: Flint Latest (free) | 262K |
 | `scaledown/toolcall:free` | ScaleDown: Toolcall (free) | 1M |
+| `stealth/tinsel-alpha` | Tinsel Alpha | 1.0M |
 
 <!-- OPENROUTER_FREE_END -->
 

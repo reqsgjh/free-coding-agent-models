@@ -1,8 +1,8 @@
 {
-  "fetched_at": "2026-12-04T05:03:14.599436+00:00",
+  "fetched_at": "2026-12-05T13:06:58.132740+00:00",
   "source": "https://openrouter.ai/api/v1/models",
-  "total_models": 468,
-  "free_models": 15,
+  "total_models": 472,
+  "free_models": 16,
   "models": [
     {
       "id": "baidu/ernie-5.5-flash-preview:free",
@@ -134,6 +134,15 @@
       "id": "scaledown/toolcall:free",
       "name": "ScaleDown: Toolcall (free)",
       "context_length": 1000000,
+      "pricing": {
+        "prompt": "0",
+        "completion": "0"
+      }
+    },
+    {
+      "id": "stealth/tinsel-alpha",
+      "name": "Tinsel Alpha",
+      "context_length": 1048576,
       "pricing": {
         "prompt": "0",
         "completion": "0"
