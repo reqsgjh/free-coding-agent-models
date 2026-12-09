@@ -1,7 +1,7 @@
 {
-  "fetched_at": "2026-12-08T15:17:26.959401+00:00",
+  "fetched_at": "2026-12-09T17:44:20.834853+00:00",
   "source": "https://openrouter.ai/api/v1/models",
-  "total_models": 471,
+  "total_models": 475,
   "free_models": 15,
   "models": [
     {
@@ -53,6 +53,15 @@
       "id": "liquid/lfm-3-1.7b:free",
       "name": "LiquidAI: LFM3-1.7B (free)",
       "context_length": 262144,
+      "pricing": {
+        "prompt": "0",
+        "completion": "0"
+      }
+    },
+    {
+      "id": "meta/muse-ember-1.1:free",
+      "name": "Meta: Muse Ember 1.1 (free)",
+      "context_length": 1048576,
       "pricing": {
         "prompt": "0",
         "completion": "0"
@@ -125,15 +134,6 @@
       "id": "scaledown/toolcall:free",
       "name": "ScaleDown: Toolcall (free)",
       "context_length": 1000000,
-      "pricing": {
-        "prompt": "0",
-        "completion": "0"
-      }
-    },
-    {
-      "id": "stealth/tinsel-alpha",
-      "name": "Tinsel Alpha",
-      "context_length": 1048576,
       "pricing": {
         "prompt": "0",
         "completion": "0"
