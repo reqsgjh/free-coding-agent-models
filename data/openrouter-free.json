@@ -1,8 +1,8 @@
 {
-  "fetched_at": "2026-12-09T17:44:20.834853+00:00",
+  "fetched_at": "2026-12-10T19:23:18.273092+00:00",
   "source": "https://openrouter.ai/api/v1/models",
-  "total_models": 475,
-  "free_models": 15,
+  "total_models": 474,
+  "free_models": 14,
   "models": [
     {
       "id": "openrouter/free",
@@ -98,15 +98,6 @@
       "id": "nvidia/nemotron-3.5-super-vl:free",
       "name": "NVIDIA: Nemotron 3.5 Super VL (free)",
       "context_length": 1000000,
-      "pricing": {
-        "prompt": "0",
-        "completion": "0"
-      }
-    },
-    {
-      "id": "particle-ai/particle-1:free",
-      "name": "Particle AI: Particle-1 (free)",
-      "context_length": 1048576,
       "pricing": {
         "prompt": "0",
         "completion": "0"
