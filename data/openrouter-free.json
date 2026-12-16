@@ -1,8 +1,8 @@
 {
-  "fetched_at": "2026-12-14T20:35:04.916320+00:00",
+  "fetched_at": "2026-12-16T00:07:12.948073+00:00",
   "source": "https://openrouter.ai/api/v1/models",
-  "total_models": 469,
-  "free_models": 16,
+  "total_models": 472,
+  "free_models": 17,
   "models": [
     {
       "id": "openrouter/free",
@@ -37,7 +37,8 @@
       "context_length": 1048576,
       "pricing": {
         "prompt": "0",
-        "completion": "0"
+        "completion": "0",
+        "request": "0.04"
       }
     },
     {
@@ -46,7 +47,8 @@
       "context_length": 1048576,
       "pricing": {
         "prompt": "0",
-        "completion": "0"
+        "completion": "0",
+        "request": "0.08"
       }
     },
     {
@@ -125,6 +127,15 @@
       "id": "scaledown/toolcall:free",
       "name": "ScaleDown: Toolcall (free)",
       "context_length": 1000000,
+      "pricing": {
+        "prompt": "0",
+        "completion": "0"
+      }
+    },
+    {
+      "id": "scaledown/toolcall-fast:free",
+      "name": "ScaleDown: Toolcall Fast (free)",
+      "context_length": 100000,
       "pricing": {
         "prompt": "0",
         "completion": "0"
