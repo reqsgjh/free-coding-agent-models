@@ -1,7 +1,7 @@
 {
-  "fetched_at": "2026-12-16T15:12:01.825171+00:00",
+  "fetched_at": "2026-12-17T10:51:04.350335+00:00",
   "source": "https://openrouter.ai/api/v1/models",
-  "total_models": 473,
+  "total_models": 472,
   "free_models": 17,
   "models": [
     {
