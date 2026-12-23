@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-22T11:11:32.204704+00:00",
+  "fetched_at": "2026-12-23T11:16:32.172997+00:00",
   "source": "https://openrouter.ai/api/v1/models",
   "total_models": 488,
   "free_models": 18,
@@ -107,6 +107,15 @@
       }
     },
     {
+      "id": "particle-ai/particle-1:free",
+      "name": "Particle AI: Particle-1 (free)",
+      "context_length": 1048576,
+      "pricing": {
+        "prompt": "0",
+        "completion": "0"
+      }
+    },
+    {
       "id": "prime-intellect/intellect-4:free",
       "name": "Prime Intellect: INTELLECT-4 (free)",
       "context_length": 1048576,
@@ -137,15 +146,6 @@
       "id": "scaledown/toolcall:free",
       "name": "ScaleDown: Toolcall (free)",
       "context_length": 1000000,
-      "pricing": {
-        "prompt": "0",
-        "completion": "0"
-      }
-    },
-    {
-      "id": "scaledown/toolcall-fast:free",
-      "name": "ScaleDown: Toolcall Fast (free)",
-      "context_length": 100000,
       "pricing": {
         "prompt": "0",
         "completion": "0"
